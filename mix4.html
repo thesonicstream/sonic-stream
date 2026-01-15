@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>#4 Wrestlin' With Satan — ◠ ◡ radio ◠ ◡</title>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      background-color: #1c1f22;
+      color: #cfd6dc;
+      padding: 40px;
+    }
+
+    .header {
+      max-width: 1000px;
+      margin: 0 auto 20px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .site-title {
+      font-size: 36px;
+      font-weight: 700;
+      color: #C46A2B;
+      text-decoration: none;
+    }
+
+    .site-title:hover { text-decoration: none; }
+
+    .header-right {
+      text-align: right;
+      font-family: "Courier New", monospace;
+      font-size: 13px;
+      line-height: 1.4;
+      color: #cfd6dc;
+    }
+
+    .header-right a {
+      color: #cfd6dc;
+      text-decoration: none;
+    }
+
+    .header-right a:hover { text-decoration: underline; }
+
+    .mix-subtitle {
+      margin-top: 8px;
+      font-family: 'Jost', sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+      color: #C46A2B;
+    }
+
+    .divider {
+      border: none;
+      height: 3px;
+      background-color: #cfd6dc;
+      max-width: 1000px;
+      margin: 0 auto 40px auto;
+    }
+
+    .mix-container {
+      max-width: 1000px;
+      margin: 0 auto 30px auto;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .image-wrapper {
+      width: 300px;
+      flex-shrink: 0;
+    }
+
+    .image-wrapper img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      display: block;
+    }
+
+    .tracklist {
+      flex-grow: 1;
+      max-width: calc(100% - 300px);
+      font-family: "Courier New", monospace;
+      font-size: 12px;
+      color: #cfd6dc;
+      max-height: 400px;
+      overflow-y: hidden;
+      padding-right: 10px;
+      text-align: right;
+    }
+
+    .tracklist:hover { overflow-y: auto; }
+    .tracklist ul { list-style: none; margin: 0; padding: 0; }
+    .tracklist li { margin-bottom: 3px; }
+
+    .tracklist::-webkit-scrollbar { width: 6px; }
+    .tracklist::-webkit-scrollbar-track { background: transparent; }
+    .tracklist::-webkit-scrollbar-thumb {
+      background-color: rgba(207,214,220,0);
+      border-radius: 999px;
+      transition: background-color 0.3s ease;
+    }
+    .tracklist:hover::-webkit-scrollbar-thumb { background-color: rgba(207,214,220,0.6); }
+    .tracklist { scrollbar-width: thin; scrollbar-color: rgba(207,214,220,0) transparent; }
+    .tracklist:hover { scrollbar-color: rgba(207,214,220,0.6) transparent; }
+
+    .audio-player {
+      max-width: 1000px;
+      margin: 20px auto 10px auto;
+      background-color: #262a2e;
+      padding: 6px 10px;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .play-button {
+      background-color: #cfd6dc;
+      border: none;
+      border-radius: 50%;
+      width: 28px;
+      height: 28px;
+      cursor: pointer;
+      font-weight: bold;
+      color: #1c1f22;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+    }
+
+    .progress-container {
+      flex-grow: 1;
+      height: 6px;
+      background-color: #1c1f22;
+      border-radius: 3px;
+      cursor: pointer;
+      position: relative;
+    }
+
+    .progress {
+      height: 100%;
+      width: 0%;
+      background-color: #cfd6dc;
+      border-radius: 3px;
+    }
+
+    /* BACK & DOWNLOAD LINKS */
+    .bottom-links {
+      max-width: 1000px;
+      margin: 0 auto 40px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .back, .download {
+      font-weight: 600;
+      text-decoration: none;
+      color: #C46A2B;
+    }
+
+    .back:hover, .download:hover { text-decoration: underline; }
+    .download { font-family: "Courier New", monospace; font-size: 12px; }
+
+    @media (max-width:700px) {
+      .mix-container { flex-direction: column; align-items: center; }
+      .tracklist { max-width: 90%; text-align: left; }
+      .image-wrapper { width: 80%; }
+      .header { flex-direction: column; gap: 10px; }
+      .header-right { text-align: left; }
+      .bottom-links { flex-direction: column; gap: 10px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <a href="index.html" class="site-title">◠ ◡ radio ◠ ◡</a>
+
+    <div class="header-right">
+      THE SONIC STREAM<br>
+      radio mixes by sam j<br>
+      <a href="https://pablos-cruise.tumblr.com" target="_blank">pablos-cruise.tumblr.com</a>
+      <div class="mix-subtitle">#4 Wrestlin' With Satan</div>
+    </div>
+  </div>
+
+  <hr class="divider">
+
+  <div class="mix-container">
+    <div class="image-wrapper">
+      <img src="images/mix4.jpg" alt="Mix 4">
+    </div>
+
+    <div class="tracklist">
+      <ul>
+        <li>Piney Grove Spiritual Singers - Get Back Satan</li>
+        <li>Zero Jones - Wrestlin' With Satan</li>
+        <li>Captain Beefheart & His Magic Band - Grow Fins</li>
+        <li>Johnnie Taylor - I Believe In You (You Believe In Me)</li>
+        <li>Delroy Wilson - Someone Has Stolen My Baby</li>
+        <li>Dennis Alcapone - No. One Station (Buttercup)</li>
+        <li>Cripple Clarence Lofton - I Don't Know</li>
+        <li>Ed Young, Lonnie Young Sr., GD Young (recorded by Alan Lomax) - Ida Reed</li>
+        <li>Bessie Jones (recorded by Alan Lomax) - Moses Don't Get Lost</li>
+        <li>Prince La La - Things Have Changed</li>
+        <li>The Pipes - Let Me Give You Money</li>
+        <li>James Brown - Further On Up The Road</li>
+        <li>Episode Six - Jak D'or</li>
+        <li>Johnny Guitar Watson - Cop & Blow</li>
+        <li>Im Song Soeum, Chhun Vanna - No Husband</li>
+        <li>Dara Chom Chan - Give Me One Kiss</li>
+        <li>Brian Eno - Cindy Tells Me</li>
+        <li>Big Brother & The Holding Company - All Is Loneliness</li>
+        <li>Prolapse - Doorstop Rhythmic Bloc (BBC Session)</li>
+        <li>The Fall - Hot Cake</li>
+        <li>Tha Retail Simps - Rock n Roll</li>
+        <li>Brakes - Pick Up The Phone</li>
+        <li>Coachwhips - Tonight's The Night</li>
+        <li>T-Model Ford - To The Left To The Right</li>
+        <li>Wild Jimmy Spruill - Scratchin'</li>
+        <li>Bunker Hill - The Girl Can't Dance</li>
+        <li>Funkadelic - Wars of Armageddon</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="audio-player">
+    <button class="play-button" id="playBtn">▶</button>
+    <div class="progress-container" id="progressContainer">
+      <div class="progress" id="progress"></div>
+    </div>
+    <audio id="audio">
+      <source src="audio/mix4.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <div class="bottom-links">
+    <a class="back" href="index.html">←</a>
+    <a class="download" href="audio/mix4.mp3" download>download</a>
+  </div>
+
+  <script>
+    const audio = document.getElementById('audio');
+    const playBtn = document.getElementById('playBtn');
+    const progress = document.getElementById('progress');
+    const progressContainer = document.getElementById('progressContainer');
+
+    playBtn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        playBtn.textContent = '❚❚';
+      } else {
+        audio.pause();
+        playBtn.textContent = '▶';
+      }
+    });
+
+    audio.addEventListener('timeupdate', () => {
+      progress.style.width = (audio.currentTime / audio.duration) * 100 + '%';
+    });
+
+    progressContainer.addEventListener('click', e => {
+      const rect = progressContainer.getBoundingClientRect();
+      audio.currentTime = ((e.clientX - rect.left) / rect.width) * audio.duration;
+    });
+  </script>
+
+</body>
+</html>

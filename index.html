@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>◠ ◡ radio ◠ ◡</title>
+
+  <!-- Google Font: Jost -->
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Jost', sans-serif;
+      background-color: #1c1f22;
+      color: #ecf0f1;
+      padding: 40px;
+    }
+
+    /* HEADER */
+    .header {
+      max-width: 1000px;
+      margin: 0 auto 20px auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+
+    .site-title {
+      font-size: 36px;
+      font-weight: 700;
+      color: #C46A2B;
+    }
+
+    /* RIGHT HEADER TEXT */
+    .header-info {
+      font-family: "Courier New", Courier, monospace;
+      font-size: 13px;
+      line-height: 1.4;
+      color: #cfd6dc;
+      text-align: right;
+    }
+
+    .header-info a {
+      color: #cfd6dc;
+      text-decoration: none;
+    }
+
+    .header-info a:hover {
+      text-decoration: underline;
+    }
+
+    /* DIVIDER */
+    .divider {
+      border: none;
+      height: 3px;
+      background-color: #cfd6dc;
+      max-width: 1000px;
+      margin: 0 auto 40px auto;
+    }
+
+    /* GRID */
+    .grid {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    /* GRID ITEM */
+    .grid-item {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .grid-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .grid-item:hover img {
+      transform: scale(1.05);
+    }
+
+    /* HOVER TITLE */
+    .grid-title {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: #ecf0f1;
+      background: rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      text-align: center;
+    }
+
+    .grid-item:hover .grid-title {
+      opacity: 1;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      height: 100%;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .header {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .header-info {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 500px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="site-title">◠ ◡ radio ◠ ◡</div>
+
+    <div class="header-info">
+      THE SONIC STREAM<br>
+      radio mixes by sam j<br>
+      <a href="https://pablos-cruise.tumblr.com" target="_blank">
+        pablos-cruise.tumblr.com
+      </a>
+    </div>
+  </div>
+
+  <!-- DIVIDER -->
+  <hr class="divider">
+
+  <!-- GRID -->
+  <div class="grid">
+
+    <div class="grid-item">
+      <a href="mix6.html">
+        <img src="images/mix6.jpg" alt="Mix 6">
+        <div class="grid-title">Electrical Language</div>
+      </a>
+    </div>
+
+    <div class="grid-item">
+      <a href="mix5.html">
+        <img src="images/mix5.jpg" alt="Mix 5">
+        <div class="grid-title">ALT#2 - Happy Days</div>
+      </a>
+    </div>
+
+    <div class="grid-item">
+      <a href="mix4.html">
+        <img src="images/mix4.jpg" alt="Mix 4">
+        <div class="grid-title">Wrestlin' With Satan</div>
+      </a>
+    </div>
+
+    <div class="grid-item">
+      <a href="mix3.html">
+        <img src="images/mix3.jpg" alt="Mix 3">
+        <div class="grid-title">River At Work</div>
+      </a>
+    </div>
+
+    <div class="grid-item">
+      <a href="mix2.html">
+        <img src="images/mix2.jpg" alt="Mix 2">
+        <div class="grid-title">ALT#1 - Red Skeletons</div>
+      </a>
+    </div>
+
+    <div class="grid-item">
+      <a href="mix1.html">
+        <img src="images/mix1.jpg" alt="Mix 1">
+        <div class="grid-title">Hustle</div>
+      </a>
+    </div>
+
+  </div>
+
+</body>
+</html>
